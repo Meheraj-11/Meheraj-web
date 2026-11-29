@@ -261,7 +261,6 @@ html[data-theme='light'] .theme-toggle .moon { display: block; }
 .social-btn:hover { --ty: -5px; }
 .social-fb:hover { background: #0866ff; border-color: #0866ff; color: #fff; box-shadow: 0 14px 30px -12px rgba(8, 102, 255, 0.7); }
 .social-ig:hover { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); border-color: transparent; color: #fff; box-shadow: 0 14px 30px -12px rgba(220, 39, 102, 0.7); }
-.social-dc:hover { background: #5865f2; border-color: #5865f2; color: #fff; box-shadow: 0 14px 30px -12px rgba(88, 101, 242, 0.75); }
 .social-gh:hover { background: #24292e; border-color: #24292e; color: #fff; box-shadow: 0 14px 30px -12px rgba(36, 41, 46, 0.7); }
 .social-x:hover { background: #000; border-color: #000; color: #fff; box-shadow: 0 14px 30px -12px rgba(0, 0, 0, 0.7); }
 .social-li:hover { background: #0a66c2; border-color: #0a66c2; color: #fff; box-shadow: 0 14px 30px -12px rgba(10, 102, 194, 0.7); }
@@ -777,4 +776,5 @@ html[data-theme='light'] .card-menu-item:hover, html[data-theme='light'] .card-m
   #typewrite::after { animation: none; }
   .cloud, .fog { animation: none !important; }
   .btn, .social-btn, .tilt { transform: none !important; }
+  html.has-cursor, html.has-cursor a, html.has-cursor button, html.has-cursor [data-hover] { cursor: auto; }
 }
